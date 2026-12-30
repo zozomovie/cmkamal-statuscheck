@@ -127,7 +127,8 @@ async function openFastStatusPage() {
         const t = document.body?.innerText || "";
         return /(-?\d+\s*[+\-×x*/÷−]\s*-?\d+)/.test(t);
       },
-      { timeout: 12000 }
+      null,
+      { timeout: 30000 }
     )
     .catch(() => {});
 
@@ -174,6 +175,15 @@ app.get("/api/start", async (_req, res) => {
     }
 
     if (!captchaFormula) {
+      const info = await page
+        .evaluate(() => ({
+          url: location.href,
+          title: document.title,
+          state: document.readyState,
+          text: (document.body?.innerText || "").slice(0, 500)
+        }))
+        .catch((e) => ({ error: e.message }));
+      console.log("CAPTCHA_DEBUG", JSON.stringify(info));
       await context.close().catch(() => {});
       return res.status(500).json({
         ok: false,

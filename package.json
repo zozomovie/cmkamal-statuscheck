@@ -1,0 +1,10 @@
+{
+  "name": "cmkamal-checker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node d.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "playwright": "1.65.2"
+  }
+}

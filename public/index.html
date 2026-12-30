@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मुख्यमंत्री कमल योजना | आवेदन स्थिति</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+ --navy:#153c75;
+ --blue:#2563a6;
+ --saffron:#ed8b18;
+ --green:#16834a;
+ --text:#20344f;
+ --muted:#73839a;
+ --border:#dce5ef;
+ --bg:#f2f5fa;
+}
+
+body{
+ font-family:"Noto Sans Devanagari",system-ui,"Segoe UI",sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ min-height:100vh;
+}
+
+/* Header */
+.topline{
+ height:5px;
+ background:linear-gradient(90deg,#ed8b18 33.3%,white 33.3% 66.6%,#16834a 66.6%);
+}
+
+.header{
+ background:#fff;
+ border-bottom:1px solid #e4eaf2;
+ box-shadow:0 5px 20px #173c7810;
+}
+
+.header-inner{
+ max-width:1200px;
+ margin:auto;
+ padding:22px 30px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:25px;
+}
+
+.person{
+ width:112px;
+ flex-shrink:0;
+ text-align:center;
+}
+
+.person img{
+ width:86px;
+ height:100px;
+ object-fit:cover;
+ object-position:top;
+ border-radius:12px;
+ border:3px solid #f1f4f8;
+ box-shadow:0 5px 15px #173c7815;
+ background:#edf2f8;
+}
+
+.person p{
+ font-size:12px;
+ font-weight:800;
+ margin-top:8px;
+ color:#344760;
+}
+
+.brand{
+ flex:1;
+ text-align:center;
+}
+
+.brand .small{
+ font-size:12px;
+ color:#687991;
+ letter-spacing:1px;
+ font-weight:700;
+}
+
+.brand h1{
+ font-size:clamp(24px,3vw,38px);
+ font-weight:900;
+ color:var(--navy);
+ margin:7px 0;
+ line-height:1.5;
+}
+
+.brand h2{
+ font-size:17px;
+ color:var(--green);
+ font-weight:800;
+}
+
+.brand .subtitle{
+ font-size:13px;
+ color:#77869b;
+ margin-top:8px;
+}
+
+/* Main */
+.main{
+ max-width:1050px;
+ margin:45px auto;
+ padding:0 24px;
+}
+
+.intro{
+ text-align:center;
+ margin-bottom:28px;
+}
+
+.intro .tag{
+ display:inline-flex;
+ align-items:center;
+ gap:7px;
+ padding:7px 14px;
+ border:1px solid #cde7d7;
+ background:#edf9f1;
+ color:#187345;
+ border-radius:30px;
+ font-size:12px;
+ font-weight:800;
+ margin-bottom:15px;
+}
+
+.intro h2{
+ font-size:clamp(23px,3vw,31px);
+ color:var(--navy);
+ font-weight:900;
+}
+
+.intro p{
+ margin-top:9px;
+ color:var(--muted);
+ font-size:14px;
+}
+
+/* Card */
+.card{
+ background:#fff;
+ border:1px solid #dce5ef;
+ border-radius:20px;
+ overflow:hidden;
+ box-shadow:0 15px 45px rgba(26,55,95,.08);
+}
+
+.card-head{
+ padding:25px 30px;
+ color:white;
+ background:linear-gradient(115deg,#153c75,#2c63a5);
+ display:flex;
+ align-items:center;
+ gap:17px;
+}
+
+.head-icon{
+ width:52px;
+ height:52px;
+ border:1px solid #ffffff30;
+ background:#ffffff15;
+ border-radius:14px;
+ display:grid;
+ place-items:center;
+ flex-shrink:0;
+}
+
+.card-head h3{
+ font-size:20px;
+ font-weight:850;
+}
+
+.card-head p{
+ font-size:13px;
+ color:#dceaff;
+ margin-top:6px;
+}
+
+.form{
+ padding:30px;
+}
+
+.field{
+ margin-bottom:24px;
+}
+
+.label{
+ display:block;
+ margin-bottom:10px;
+ font-size:14px;
+ font-weight:800;
+ color:#2a4261;
+}
+
+.input{
+ width:100%;
+ height:55px;
+ border:1.5px solid #d5e0ed;
+ border-radius:12px;
+ background:#fbfdff;
+ padding:0 16px;
+ font-size:15px;
+ color:#243b59;
+ outline:none;
+ transition:.2s;
+}
+
+.input:focus{
+ border-color:#3475bd;
+ background:#fff;
+ box-shadow:0 0 0 4px #3475bd15;
+}
+
+.input::placeholder{color:#9baabc}
+
+/* Captcha */
+.captcha{
+ border:1px solid #dce5ef;
+ border-radius:15px;
+ padding:20px;
+ background:linear-gradient(135deg,#f7faff,#edf3fb);
+}
+
+.cap-head{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+ margin-bottom:15px;
+}
+
+.cap-title{
+ font-size:14px;
+ font-weight:850;
+ color:#2a4261;
+ display:flex;
+ align-items:center;
+ gap:9px;
+}
+
+.live{
+ font-size:10px;
+ color:#16834a;
+ font-weight:800;
+ display:flex;
+ align-items:center;
+ gap:6px;
+}
+
+.live-dot{
+ width:8px;
+ height:8px;
+ background:#22a45a;
+ border-radius:50%;
+ box-shadow:0 0 0 4px #d9f5e4;
+}
+
+.cap-display{
+ min-height:88px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:
+  radial-gradient(circle at 20% 20%,#dfeafa 0,transparent 35%),
+  linear-gradient(135deg,#fff,#edf3fb);
+ border:1px dashed #aebfd6;
+ border-radius:12px;
+ padding:16px;
+ text-align:center;
+}
+
+.formula{
+ font-size:clamp(25px,4vw,34px);
+ font-weight:950;
+ letter-spacing:2px;
+ color:#173c78;
+ text-shadow:1px 1px #d2e0f3;
+}
+
+.cap-bottom{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ margin-top:14px;
+}
+
+.cap-bottom small{
+ font-size:12px;
+ color:#75869c;
+}
+
+.refresh{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:8px;
+ min-height:43px;
+ padding:0 15px;
+ background:#fff;
+ color:#244e83;
+ border:1px solid #cbd9e9;
+ border-radius:10px;
+ font-size:12px;
+ font-weight:800;
+ cursor:pointer;
+ transition:.2s;
+}
+
+.refresh:hover{
+ background:#e7f0fc;
+ transform:translateY(-1px);
+}
+
+.refresh:disabled{
+ opacity:.5;
+ cursor:wait;
+}
+
+/* Search */
+.search-btn{
+ width:100%;
+ height:59px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ background:linear-gradient(110deg,#173c78,#2e68ac);
+ color:#fff;
+ border:none;
+ border-radius:13px;
+ font-size:17px;
+ font-weight:850;
+ cursor:pointer;
+ box-shadow:0 8px 22px #173c7825;
+ transition:.2s;
+}
+
+.search-btn:hover{
+ transform:translateY(-2px);
+ box-shadow:0 12px 28px #173c7835;
+}
+
+.search-btn:active{
+ transform:scale(.99);
+}
+
+.search-btn:disabled{
+ opacity:.7;
+ cursor:wait;
+ transform:none;
+}
+
+.search-btn svg{
+ width:23px;
+ height:23px;
+}
+
+.spinner{
+ width:21px;
+ height:21px;
+ border:3px solid #ffffff50;
+ border-top-color:#fff;
+ border-radius:50%;
+ animation:spin .7s linear infinite;
+}
+
+@keyframes spin{
+ to{transform:rotate(360deg)}
+}
+
+/* Result */
+.result-section{
+ padding:0 30px 30px;
+}
+
+.result-head{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ margin:10px 0 16px;
+}
+
+.result-head h3{
+ font-size:19px;
+ font-weight:850;
+ color:var(--navy);
+}
+
+.result-label{
+ display:flex;
+ align-items:center;
+ gap:7px;
+ font-size:11px;
+ font-weight:850;
+ color:#2362a3;
+ background:#eaf2fc;
+ padding:7px 12px;
+ border-radius:30px;
+}
+
+.result-box{
+ min-height:150px;
+ border:1px solid #dce5ef;
+ background:#fbfdff;
+ border-radius:14px;
+ padding:22px;
+ overflow-x:auto;
+ font-size:14px;
+ line-height:1.8;
+ color:#344a66;
+ white-space:pre-wrap;
+}
+
+.empty{
+ min-height:140px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ text-align:center;
+ white-space:normal;
+ color:#8a9bb0;
+}
+
+.empty svg{
+ width:45px;
+ height:45px;
+ color:#a8b9ce;
+}
+
+.result-box table{
+ width:100%;
+ border-collapse:collapse;
+ white-space:normal;
+}
+
+.result-box th,
+.result-box td{
+ padding:13px 15px;
+ text-align:left;
+ border:1px solid #dce5ef;
+ font-size:13px;
+ word-break:break-word;
+}
+
+.result-box th{
+ background:#eaf2fc;
+ color:#173c78;
+ font-weight:850;
+}
+
+.result-box tr:nth-child(even) td{
+ background:#f8fbff;
+}
+
+.result-box .status,
+.result-box .badge{
+ display:inline-block;
+ background:#dcfce7;
+ color:#166534;
+ padding:5px 12px;
+ border-radius:30px;
+ font-size:12px;
+ font-weight:850;
+}
+
+/* Server popup */
+.modal-overlay{
+ position:fixed;
+ inset:0;
+ z-index:9999;
+ display:none;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+ background:rgba(12,27,48,.62);
+ backdrop-filter:blur(7px);
+ -webkit-backdrop-filter:blur(7px);
+}
+
+.modal-overlay.show{
+ display:flex;
+ animation:fadeIn .2s ease;
+}
+
+.modal{
+ width:100%;
+ max-width:430px;
+ background:#fff;
+ border-radius:23px;
+ overflow:hidden;
+ box-shadow:0 30px 100px #0004;
+ animation:popIn .28s ease;
+}
+
+.modal-top{
+ height:7px;
+ background:linear-gradient(90deg,#ef4444,#f97316);
+}
+
+.modal-body{
+ padding:30px;
+ text-align:center;
+}
+
+.error-icon{
+ width:80px;
+ height:80px;
+ margin:0 auto 20px;
+ border-radius:24px;
+ background:linear-gradient(135deg,#fff0f0,#ffe2e2);
+ display:grid;
+ place-items:center;
+}
+
+.error-icon svg{
+ width:43px;
+ height:43px;
+ color:#dc2626;
+}
+
+.modal h3{
+ font-size:23px;
+ font-weight:900;
+ color:#1e334e;
+ margin-bottom:10px;
+}
+
+.modal p{
+ font-size:14px;
+ line-height:1.8;
+ color:#708096;
+}
+
+.error-detail{
+ margin-top:16px;
+ padding:13px;
+ border:1px solid #fee2e2;
+ background:#fff7f7;
+ border-radius:11px;
+ color:#b42318;
+ font-size:12px;
+ line-height:1.7;
+}
+
+.modal-actions{
+ display:flex;
+ gap:12px;
+ margin-top:24px;
+}
+
+.modal-btn{
+ flex:1;
+ min-height:48px;
+ border-radius:11px;
+ font-size:14px;
+ font-weight:850;
+ cursor:pointer;
+ border:none;
+}
+
+.close-btn{
+ background:#f0f4f9;
+ color:#43566f;
+}
+
+.retry-btn{
+ background:linear-gradient(110deg,#173c78,#2e68ac);
+ color:#fff;
+ box-shadow:0 5px 15px #173c7820;
+}
+
+@keyframes fadeIn{
+ from{opacity:0}
+ to{opacity:1}
+}
+
+@keyframes popIn{
+ from{transform:translateY(15px) scale(.96);opacity:0}
+ to{transform:translateY(0) scale(1);opacity:1}
+}
+
+/* Tablet */
+@media(min-width:601px) and (max-width:900px){
+ .header-inner{padding:20px}
+ .person{width:90px}
+ .person img{width:72px;height:85px}
+ .brand h1{font-size:27px}
+ .main{margin:35px auto;padding:0 22px}
+ .form{padding:25px}
+ .result-section{padding:0 25px 25px}
+}
+
+/* Mobile */
+@media(max-width:600px){
+ .header-inner{
+  padding:13px 9px;
+  gap:7px;
+ }
+
+ .person{width:57px}
+ .person img{
+  width:49px;
+  height:62px;
+  border-radius:7px;
+  border-width:2px;
+ }
+
+ .person p{
+  font-size:8px;
+  margin-top:5px;
+  line-height:1.4;
+ }
+
+ .brand .small{
+  font-size:8px;
+  letter-spacing:0;
+ }
+
+ .brand h1{
+  font-size:17px;
+  line-height:1.5;
+  margin:3px 0;
+ }
+
+ .brand h2{font-size:11px}
+ .brand .subtitle{
+  font-size:8px;
+  margin-top:4px;
+ }
+
+ .main{
+  margin:24px auto;
+  padding:0 12px;
+ }
+
+ .intro{margin-bottom:20px}
+ .intro h2{font-size:21px}
+ .intro p{font-size:12px;line-height:1.7}
+
+ .card{border-radius:15px}
+ .card-head{padding:18px}
+ .head-icon{width:43px;height:43px}
+ .card-head h3{font-size:16px}
+ .card-head p{font-size:11px;line-height:1.7}
+
+ .form{padding:19px}
+ .field{margin-bottom:21px}
+ .label{font-size:13px}
+ .input{height:50px;font-size:14px}
+
+ .captcha{padding:13px}
+ .cap-title{font-size:12px}
+ .live{font-size:9px}
+ .cap-display{min-height:72px}
+ .formula{font-size:25px}
+
+ .cap-bottom{align-items:flex-start}
+ .cap-bottom small{font-size:10px;line-height:1.7}
+ .refresh{min-height:42px;padding:0 10px;font-size:11px}
+
+ .search-btn{height:53px;font-size:15px}
+ .result-section{padding:0 19px 19px}
+ .result-head h3{font-size:16px}
+ .result-label{font-size:9px;padding:6px 9px}
+ .result-box{padding:14px;font-size:12px}
+
+ .result-box th,
+ .result-box td{
+  padding:9px;
+  font-size:11px;
+ }
+
+ .modal{max-width:360px;border-radius:19px}
+ .modal-body{padding:25px 20px}
+ .error-icon{width:68px;height:68px;border-radius:20px}
+ .modal h3{font-size:20px}
+ .modal p{font-size:13px}
+ .modal-actions{gap:9px}
+ .modal-btn{font-size:12px}
+}
+
+/* Small phones */
+@media(max-width:360px){
+ .person{width:47px}
+ .person img{width:42px;height:53px}
+ .person p{font-size:7px}
+ .brand h1{font-size:15px}
+ .brand h2{font-size:10px}
+ .cap-bottom{flex-direction:column}
+ .refresh{width:100%}
+ .formula{font-size:22px}
+}
+
+/* Accessibility */
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  animation-duration:.01ms!important;
+  transition-duration:.01ms!important;
+ }
+}
+
+/* Premium UI refresh */
+:root{--navy:#102d57;--blue:#2468b4;--saffron:#f59e0b;--green:#15803d;--text:#172b45;--muted:#667991;--border:#d9e3ef;--bg:#eef3f9}
+body{background:radial-gradient(ellipse at top,#e5effb 0,#f4f7fb 42%,#edf2f8 100%);font-family:"Noto Sans Devanagari","Hind",system-ui,"Segoe UI",sans-serif}
+.header{background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #dbe5f0;box-shadow:0 8px 30px #163c7010}
+.header-inner{padding:25px 30px}
+.person img{border-radius:16px;border:3px solid white;box-shadow:0 8px 22px #183b6720}
+.brand h1{letter-spacing:-.5px}
+.main{max-width:960px;margin:40px auto}
+.intro .tag{box-shadow:0 4px 12px #16834a0b}
+.intro h2{letter-spacing:-.4px}
+.card{border-radius:24px;border-color:#d7e2ef;box-shadow:0 24px 65px #163b6812}
+.card-head{background:linear-gradient(125deg,#102d57 0%,#1c4d86 55%,#3477bd 100%);padding:28px 32px}
+.head-icon{border-radius:16px;box-shadow:inset 0 1px #ffffff35}
+.form{padding:32px}
+.label{font-size:14px;letter-spacing:.1px}
+.input{height:58px;border-radius:14px;background:#f8fbff;border-color:#d5e1ef;padding:0 18px;font-size:16px}
+.input:focus{border-color:#367bc2;box-shadow:0 0 0 5px #3475bd16}
+.captcha{border-radius:18px;background:linear-gradient(145deg,#f7faff,#edf4fc);padding:22px}
+.cap-display{border-radius:14px;background:linear-gradient(145deg,#fff,#eaf2fc);min-height:94px}
+.refresh{border-radius:12px;min-height:46px;box-shadow:0 3px 10px #1d47700a}
+.search-btn{height:62px;border-radius:15px;background:linear-gradient(110deg,#12345f,#2872bd);box-shadow:0 10px 24px #173c782b;font-size:17px}
+.search-btn:hover{box-shadow:0 15px 30px #173c7835}
+.result-section{padding:0 32px 32px}
+.result-box{border-radius:16px;background:#f8fbff;border-color:#d8e4f0}
+.result-head h3{font-size:20px}
+.modal{border-radius:26px;border:1px solid #ffffff80;box-shadow:0 35px 100px #061b3a55}
+.modal-body{padding:34px}
+.error-icon{border-radius:25px}
+.modal-btn{border-radius:13px;transition:.2s}
+.close-btn:hover{background:#e3eaf3}
+.retry-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+/* Compact, clearly differentiated application number & applicant cards */
+.status-result-card{display:grid;gap:9px;margin-top:16px;text-align:left;min-width:0}
+.status-number{position:relative;padding:8px 13px 9px 15px;border:1px solid #c8dcf4;background:linear-gradient(115deg,#f5f9ff 0%,#e5f0ff 100%);border-radius:12px;box-shadow:0 3px 9px #24588b0b;overflow:hidden}
+.status-number:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(#60a5fa,#2563eb)}
+.status-number .status-caption{display:block;font-size:10px;font-weight:800;letter-spacing:.25px;color:#607895;margin-bottom:2px}
+.status-number .status-value{display:block;font-size:clamp(15px,3.2vw,21px);font-weight:950;letter-spacing:.2px;color:#123d75;overflow-wrap:anywhere;word-break:break-word;line-height:1.28}
+.status-applicant{padding:8px 13px 9px 15px;border:1px solid #b8e5ce;background:linear-gradient(115deg,#f4fff9 0%,#e0f9ec 100%);border-radius:12px;box-shadow:0 3px 9px #16653409;position:relative;overflow:hidden}
+.status-applicant:before{content:"✓";position:absolute;right:10px;top:8px;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:#c6f1d8;color:#167044;font-size:11px;font-weight:900}
+.status-applicant .status-caption{display:block;font-size:10px;font-weight:800;letter-spacing:.2px;color:#237047;margin-bottom:1px}
+.status-applicant .status-value{display:block;font-size:clamp(17px,3.4vw,22px);font-weight:950;color:#14532d;overflow-wrap:anywhere;word-break:break-word;line-height:1.3;padding-right:23px}
+.status-state{position:relative;padding:12px 16px 13px;border:1px solid #e8c84b;background:linear-gradient(120deg,#fff9df 0%,#ffedaa 58%,#fff6cf 100%);border-radius:15px;box-shadow:0 5px 14px #a8790812,inset 4px 0 #eab308;overflow:hidden;display:grid;grid-template-columns:1fr;gap:5px}
+.status-state:after{content:"✓  STATUS";position:absolute;right:10px;top:9px;font-size:8px;font-weight:950;letter-spacing:.7px;color:#765600;background:#ffe27b;border:1px solid #f0ce4d;padding:4px 7px;border-radius:20px;box-shadow:0 2px 4px #8a650014}
+.status-state .status-caption{display:block;font-size:10px;font-weight:950;letter-spacing:.25px;color:#765900;margin-bottom:0;padding-right:65px}
+.status-state .status-value{display:block;font-size:clamp(14px,2.6vw,16px);line-height:1.5;font-weight:850;color:#25210f;overflow-wrap:anywhere;word-break:break-word;border-top:1px dashed #dfc04a;padding-top:7px}
+@media(max-width:600px){.status-result-card{gap:8px;margin-top:13px}.status-number,.status-applicant{padding:7px 11px 8px 13px}.status-state{padding:10px 13px 11px;border-radius:13px;gap:4px}.status-state .status-value{font-size:14px;line-height:1.45;padding-top:6px}.status-result-card .status-caption{font-size:10px}.status-state:after{top:8px;right:8px;font-size:7px;padding:3px 6px}.status-applicant:before{right:10px;top:10px;width:22px;height:22px}}
+@media(min-width:601px){.status-result-card{gap:15px}.status-state .status-value{font-size:16px}}
+.close-btn:hover{background:#e3eaf3}
+.retry-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+
+/* Premium clean layout + compact CAPTCHA */
+body{background:#f4f7fb}.header{box-shadow:0 3px 18px rgba(16,45,87,.055)}
+.header-inner{padding:20px 28px}.main{max-width:900px;margin:34px auto}
+.intro{margin-bottom:23px}.intro .tag{padding:6px 12px;margin-bottom:11px}
+.card{border-radius:20px;box-shadow:0 12px 35px rgba(25,55,90,.07)}
+.card-head{padding:23px 28px}.form{padding:27px 28px}.field{margin-bottom:20px}
+.input{height:53px;border-radius:12px;background:#fff}.captcha{padding:15px 17px;border-radius:14px}
+.cap-head{margin-bottom:10px}.cap-display{min-height:65px;padding:10px}
+.formula{font-size:clamp(22px,3vw,29px)}.cap-bottom{margin-top:10px}.refresh{min-height:39px}
+.search-btn{height:55px;border-radius:12px}.result-section{padding:0 28px 28px}
+.result-box{min-height:125px;border-radius:12px}.result-head{margin:7px 0 12px}
+.modal{border-radius:22px}.modal-body{padding:28px}.error-icon{width:70px;height:70px;margin-bottom:16px}
+.security-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(220px,.85fr);gap:17px;align-items:stretch}
+.security-row .field{margin:0}.security-row .captcha{height:100%}
+.security-row .answer-field{display:flex;flex-direction:column;justify-content:center}
+@media(max-width:650px){.security-row{grid-template-columns:1fr;gap:15px}.security-row .captcha{height:auto}
+.header-inner{padding:13px 9px}.main{margin:24px auto;padding:0 12px}.card-head{padding:18px}
+.form{padding:20px}.result-section{padding:0 20px 20px}.cap-display{min-height:60px}}
+
+/* Mobile-first polish */
+@media(max-width:600px){
+ body{font-size:14px;background:#f3f6fb}
+ .topline{height:4px}
+ .header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 10px;gap:5px}
+ .person{width:48px;flex:0 0 48px}
+ .person img{width:43px;height:52px;border-radius:9px;border-width:2px}
+ .person p{font-size:7.5px;line-height:1.25;margin-top:4px}
+ .brand{min-width:0;padding:0 3px}
+ .brand .small{font-size:8px;letter-spacing:0;line-height:1.4}
+ .brand h1{font-size:clamp(15px,4.3vw,19px);line-height:1.35;margin:3px 0;white-space:normal}
+ .brand h2{font-size:10px;line-height:1.4}
+ .brand .subtitle{font-size:8px;line-height:1.4;margin-top:3px}
+ .main{width:100%;max-width:100%;margin:22px auto;padding:0 11px}
+ .intro{margin-bottom:17px;padding:0 4px}
+ .intro .tag{font-size:10px;padding:6px 10px;margin-bottom:9px}
+ .intro h2{font-size:20px;line-height:1.45}
+ .intro p{font-size:11px;line-height:1.7;margin-top:6px}
+ .card{border-radius:16px;overflow:hidden}
+ .card-head{padding:15px 14px;gap:11px}
+ .head-icon{width:39px;height:39px;border-radius:11px}
+ .head-icon svg{width:22px;height:22px}
+ .card-head h3{font-size:14px;line-height:1.5}
+ .card-head p{font-size:10px;line-height:1.6;margin-top:3px}
+ .form{padding:16px 14px}
+ .field{margin-bottom:16px}
+ .label{font-size:12px;line-height:1.5;margin-bottom:7px}
+ .input{height:47px;border-radius:10px;padding:0 12px;font-size:13px}
+ .security-row{grid-template-columns:minmax(0,1fr);gap:12px}
+ .security-row .captcha{padding:12px;border-radius:12px}
+ .cap-head{gap:8px;margin-bottom:9px}
+ .cap-title{font-size:11px;gap:7px}
+ .cap-title svg{width:16px;height:16px}
+ .live{font-size:8px;gap:5px}
+ .live-dot{width:6px;height:6px}
+ .cap-display{min-height:57px;padding:9px;border-radius:10px}
+ .formula{font-size:22px;letter-spacing:1px}
+ .cap-bottom{margin-top:9px;align-items:center;gap:8px}
+ .cap-bottom small{font-size:9px;line-height:1.5}
+ .refresh{min-height:35px;padding:0 9px;border-radius:9px;font-size:10px;gap:5px}
+ .refresh svg{width:14px;height:14px}
+ .security-row .answer-field{display:block}
+ .search-btn{height:50px;border-radius:11px;font-size:13px;gap:9px}
+ .search-btn svg{width:20px;height:20px}
+ .result-section{padding:0 14px 16px}
+ .result-head{align-items:flex-start;margin:4px 0 10px;gap:7px}
+ .result-head h3{font-size:14px;line-height:1.5}
+ .result-label{font-size:8px;padding:5px 7px;gap:4px;white-space:nowrap}
+ .result-box{min-height:105px;padding:11px;border-radius:10px;font-size:11px;line-height:1.7}
+ .result-box th,.result-box td{padding:7px 6px;font-size:10px}
+ .empty{min-height:95px;gap:8px}
+ .empty svg{width:34px;height:34px}
+ .modal-overlay{padding:12px}
+ .modal{width:100%;max-width:370px;border-radius:19px}
+ .modal-body{padding:23px 17px}
+ .error-icon{width:60px;height:60px;border-radius:17px;margin-bottom:14px}
+ .error-icon svg{width:32px;height:32px}
+ .modal h3{font-size:18px}
+ .modal p{font-size:12px;line-height:1.7}
+ .error-detail{font-size:10px;padding:11px;margin-top:13px}
+ .modal-actions{gap:8px;margin-top:18px}
+ .modal-btn{min-height:43px;font-size:11px;border-radius:10px}
+ #statusModalResult{font-size:11px!important;padding:10px!important}
+}
+
+/* Application result popup */
+#statusModal{z-index:10000;backdrop-filter:blur(7px);background:rgba(9,25,48,.58);padding:18px}
+#statusModal .modal{width:min(94vw,650px);max-width:650px;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 28px 90px rgba(8,28,55,.32);border:1px solid #dbe7f5}
+#statusModal .modal-top{height:6px}
+#statusModal .modal-body{padding:clamp(20px,4vw,34px)}
+#statusModal .error-icon{width:62px;height:62px;margin:0 auto 14px;border-radius:18px}
+#statusModal h3{text-align:center;font-size:clamp(20px,3vw,25px);color:#12345b;margin:8px 0}
+#statusModal .modal-body>p{text-align:center;color:#64748b;font-size:14px;margin:0 0 18px}
+#statusModalResult{background:#f8fbff;border:1px solid #dce7f3;border-radius:16px;padding:clamp(14px,3vw,22px)!important;max-height:min(58vh,520px)!important;overflow:auto;overflow-wrap:anywhere;line-height:1.75;color:#233b58;font-size:14px}
+#statusModal .modal-actions{justify-content:center;margin-top:20px}
+#statusModal .close-btn{min-width:130px;background:linear-gradient(135deg,#155da8,#287bc3);color:#fff;border:0}
+
+/* Application status timeline */
+.all-updates-btn{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:7px 11px;border:0;border-radius:9px;background:linear-gradient(110deg,#163d72,#3479bf);color:#fff;font-size:11px;font-weight:850;cursor:pointer;box-shadow:0 4px 10px #1d4f8520;transition:.2s}
+.all-updates-btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.timeline-overlay{position:fixed;inset:0;z-index:11000;display:none;align-items:center;justify-content:center;padding:16px;background:#071b35a8;backdrop-filter:blur(8px)}
+.timeline-overlay.show{display:flex;animation:fadeIn .2s ease}
+.timeline-panel{width:min(100%,680px);max-height:90vh;overflow:auto;background:#fff;border:1px solid #d9e5f2;border-radius:23px;box-shadow:0 30px 100px #061a3850;animation:popIn .25s ease}
+.timeline-head{padding:20px 24px;color:#fff;background:linear-gradient(120deg,#102d57,#2868aa);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.timeline-head h3{font-size:clamp(17px,3vw,22px);font-weight:900}
+.timeline-head p{font-size:12px;color:#dbeafe;margin-top:4px}
+.timeline-close{border:1px solid #ffffff45;background:#ffffff18;color:#fff;width:34px;height:34px;border-radius:10px;font-size:21px;cursor:pointer;flex-shrink:0}
+.timeline-list{padding:24px 25px 27px}
+.timeline-item{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;padding-bottom:23px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-rail{position:relative;display:flex;justify-content:center}
+.timeline-rail:after{content:"";position:absolute;top:34px;bottom:-2px;width:3px;border-radius:4px;background:#dce5ef}
+.timeline-item:last-child .timeline-rail:after{display:none}
+.timeline-item.done .timeline-rail:after{background:linear-gradient(#20a45b,#22c55e)}
+.timeline-dot{z-index:1;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid #d7e0eb;background:#f1f5f9;color:#94a3b8;font-size:14px;font-weight:900}
+.timeline-item.done .timeline-dot{border-color:#16834a;background:linear-gradient(135deg,#16a34a,#22c55e);color:white;box-shadow:0 4px 12px #16834a35}
+.timeline-item.current .timeline-dot{border:0;background:linear-gradient(135deg,#ef4444,#b91c1c);color:#fff;box-shadow:0 0 0 5px #fee2e2,0 7px 16px #dc262630}
+
+.timeline-content{padding:13px 15px;border:1px solid #e1e8f0;border-radius:14px;background:#f8fafc;min-width:0}
+.timeline-item.done .timeline-content{background:linear-gradient(115deg,#f1fff7,#e4f8ed);border-color:#b8e5ca}
+.timeline-item.current .timeline-content{background:linear-gradient(120deg,#fff5f5,#fee2e2);border-color:#fecaca;box-shadow:0 5px 15px #dc262610}
+.timeline-item.final.current .timeline-content{background:linear-gradient(120deg,#f0fff6,#dcfce7);border-color:#a7e8bf}
+.timeline-stage{font-size:11px;font-weight:950;letter-spacing:.25px;color:#64748b;margin-bottom:6px}
+.timeline-item.current .timeline-stage{color:#b91c1c}
+.timeline-item.final.current .timeline-stage{color:#166534}
+.timeline-title{font-size:14px;font-weight:850;line-height:1.65;color:#20344f}
+.timeline-note{font-size:12px;line-height:1.65;color:#64748b;margin-top:5px}
+.timeline-item.current .timeline-note{color:#991b1b}
+.timeline-item.final.current .timeline-note{color:#166534}
+.timeline-pill{display:inline-flex;margin-top:8px;padding:4px 8px;border-radius:20px;font-size:9px;font-weight:900;background:#fee2e2;color:#b91c1c}
+.timeline-item.done .timeline-pill{background:#dcfce7;color:#166534}
+.timeline-item.future .timeline-pill{background:#e9eef5;color:#718096}
+
+/* Dialog scroll lock & centering */
+html.dialog-open,body.dialog-open{overflow:hidden!important;overscroll-behavior:none!important}
+body.dialog-open{position:fixed!important;width:100%!important;left:0!important;right:0!important}
+.modal-overlay,.timeline-overlay{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;padding:16px!important;display:none!important;align-items:center!important;justify-content:center!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain}
+.modal-overlay.show,.timeline-overlay.show{display:flex!important}
+.modal-overlay>.modal,.timeline-overlay>.timeline-panel{position:relative!important;margin:auto!important;max-height:calc(100dvh - 32px)!important}
+.modal-overlay>.modal{width:min(100%,430px)!important;display:flex!important;flex-direction:column!important;overflow:hidden!important}
+.modal-overlay>.modal>.modal-body{min-height:0!important;max-height:calc(100dvh - 90px)!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch!important}
+.timeline-overlay>.timeline-panel{width:min(100%,680px)!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch!important}
+
+/* Refined application status card */
+.status-state{border:1px solid #e8c64b!important;background:linear-gradient(135deg,#fff9d9 0%,#ffefaa 100%)!important;box-shadow:0 7px 20px rgba(168,126,10,.12),inset 4px 0 #d6a817!important;border-radius:15px!important;gap:8px!important;padding:15px 16px 14px!important}
+.status-state:after{content:"आवेदन स्थिति"!important;color:#28220b!important;background:#ffe36b!important;border:1px solid #e5c23f!important;letter-spacing:0!important}
+.status-state .status-caption{color:#4b3d12!important;font-size:11px!important;padding-right:78px!important}
+.status-state .status-value{border-top:1px solid #e6cf68!important;color:#171407!important;padding-top:9px!important;font-size:clamp(15px,2.7vw,18px)!important;line-height:1.55!important;font-weight:850!important}
+.status-state .all-updates-btn{margin-top:4px!important;border-radius:10px!important;padding:9px 13px!important;font-size:12px!important;box-shadow:0 5px 13px #1d4f8520!important}
+
+/* Mobile CAPTCHA row */
+@media(max-width:600px){
+ .security-row .captcha{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;column-gap:9px!important;row-gap:8px!important;align-items:stretch!important;padding:12px 11px!important;border-radius:12px!important}
+ .security-row .cap-head{grid-column:1 / -1!important;margin-bottom:8px!important}
+ .security-row .cap-display{grid-column:1!important;min-height:48px!important;padding:7px 10px!important;display:flex!important;align-items:center!important;justify-content:center!important}
+ .security-row .formula{width:100%!important;text-align:center!important;font-size:21px!important;letter-spacing:1.2px!important}
+ .security-row .cap-bottom{grid-column:2!important;margin-top:0!important;display:flex!important;align-items:center!important;justify-content:center!important}
+ .security-row .cap-bottom small{display:none!important}
+ .security-row .refresh{min-height:48px!important;height:100%!important;padding:0 9px!important;font-size:9px!important;white-space:nowrap!important}
+ .answer-field .input{height:43px!important;padding:0 12px!important;font-size:13px!important}
+}
+
+/* Inline CAPTCHA validation */
+.captcha-inline-error{display:none;margin-top:8px;padding:9px 12px;border:1px solid #fecaca;border-radius:10px;background:#fff1f2;color:#b42318;font-size:13px;font-weight:750;line-height:1.5}
+.captcha-inline-error.show{display:block}
+.input.captcha-invalid{border-color:#dc2626!important;background:#fffafa!important;box-shadow:0 0 0 3px #dc262615!important}
+
+
+/* Centered alternative detail separator: Application No. OR Mobile No. */
+.input-choice-divider{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:13px;
+  margin:-7px 0 17px;
+  color:#526b88;
+}
+.input-choice-divider .choice-line{
+  height:1px;
+  flex:1;
+  max-width:170px;
+  background:linear-gradient(90deg,transparent,#cbd9e9);
+}
+.input-choice-divider .choice-line:last-child{
+  background:linear-gradient(90deg,#cbd9e9,transparent);
+}
+.input-choice-divider .choice-text{
+  display:grid;
+  place-items:center;
+  min-width:35px;
+  height:30px;
+  padding:0 10px;
+  border:1px solid #d6e3f1;
+  border-radius:30px;
+  background:linear-gradient(135deg,#f7fbff,#eaf2fc);
+  color:#245587;
+  font-size:12px;
+  font-weight:900;
+  box-shadow:0 3px 8px #1d47700a;
+}
+@media(max-width:600px){
+  .input-choice-divider{gap:10px;margin:-5px 0 13px}
+  .input-choice-divider .choice-line{max-width:115px}
+  .input-choice-divider .choice-text{min-width:31px;height:26px;font-size:11px}
+}
+
+
+/* Centered premium application-search loader */
+.search-btn{margin-top:12px}
+.search-loader-overlay{
+ position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;
+ padding:18px;background:rgba(8,22,44,.48);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)
+}
+.search-loader-overlay.show{display:flex}
+.search-loader-card{
+ width:min(310px,calc(100vw - 36px));padding:27px 22px 24px;border-radius:23px;
+ background:linear-gradient(145deg,#fff,#f4f8ff);border:1px solid #ffffffb8;
+ box-shadow:0 28px 90px rgba(4,22,55,.3);text-align:center;animation:loaderPop .24s ease-out
+}
+.dotted-loader{width:66px;height:66px;position:relative;margin:0 auto 18px;animation:dottedSpin 1.5s linear infinite}
+.dotted-loader span{position:absolute;width:7px;height:7px;border-radius:50%;background:#2465ad;left:29.5px;top:0;transform-origin:3.5px 33px;opacity:.22}
+.dotted-loader span:nth-child(1){transform:rotate(0deg);opacity:1}
+.dotted-loader span:nth-child(2){transform:rotate(30deg);opacity:.92}
+.dotted-loader span:nth-child(3){transform:rotate(60deg);opacity:.84}
+.dotted-loader span:nth-child(4){transform:rotate(90deg);opacity:.76}
+.dotted-loader span:nth-child(5){transform:rotate(120deg);opacity:.68}
+.dotted-loader span:nth-child(6){transform:rotate(150deg);opacity:.60}
+.dotted-loader span:nth-child(7){transform:rotate(180deg);opacity:.52}
+.dotted-loader span:nth-child(8){transform:rotate(210deg);opacity:.44}
+.dotted-loader span:nth-child(9){transform:rotate(240deg);opacity:.36}
+.dotted-loader span:nth-child(10){transform:rotate(270deg);opacity:.28}
+.dotted-loader span:nth-child(11){transform:rotate(300deg);opacity:.2}
+.dotted-loader span:nth-child(12){transform:rotate(330deg);opacity:.14}
+.search-loader-card h3{margin:0;color:#183c70;font-size:18px;font-weight:850}
+.search-loader-card p{margin:8px 0 0;color:#64748b;font-size:13px;line-height:1.65}
+.search-loader-track{height:4px;margin:19px 2px 0;border-radius:9px;background:#e3ebf6;overflow:hidden}
+.search-loader-track:after{content:"";display:block;width:38%;height:100%;border-radius:9px;background:linear-gradient(90deg,#1d4e89,#55a5ef);animation:loaderProgress 1.35s ease-in-out infinite}
+@keyframes dottedSpin{to{transform:rotate(360deg)}}
+@keyframes loaderPop{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes loaderProgress{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
+@media(prefers-reduced-motion:reduce){.dotted-loader,.search-loader-track:after{animation-duration:3s}}
+
+
+
+/* Stepper polish: continuous dot-to-dot rail + compact responsive cards */
+.timeline-list{padding:20px 22px 24px}
+.timeline-item{grid-template-columns:38px minmax(0,1fr);gap:12px;padding-bottom:22px}
+.timeline-rail:after{top:17px;bottom:calc(-22px - 17px);width:3px;background:linear-gradient(180deg,#cbd8e7,#dce5ef);z-index:0}
+.timeline-item.done .timeline-rail:after{background:linear-gradient(180deg,#16a34a,#22c55e)}
+.timeline-item.current .timeline-rail:after{background:linear-gradient(180deg,#dc2626,#dce5ef)}
+.timeline-dot{position:relative;flex:0 0 34px;box-sizing:border-box}
+.timeline-item:last-child .timeline-rail:after{display:none}
+@media(max-width:600px){
+ .timeline-list{padding:14px 12px 18px}
+ .timeline-item{grid-template-columns:30px minmax(0,1fr);gap:9px;padding-bottom:15px}
+ .timeline-rail:after{top:15px;bottom:calc(-15px - 15px);width:2.5px}
+ .timeline-dot{width:30px;height:30px;flex-basis:30px;font-size:12px}
+ .timeline-item.current .timeline-dot{box-shadow:0 0 0 3px #fee2e2,0 4px 10px #dc262625}
+ .timeline-content{padding:10px 11px;border-radius:11px}
+ .timeline-stage{font-size:9px;margin-bottom:4px}
+ .timeline-title{font-size:12.5px;line-height:1.45}
+ .timeline-note{font-size:10.5px;line-height:1.45;margin-top:4px}
+ .timeline-pill{margin-top:6px;padding:3px 7px;font-size:8px}
+}
+
+/* Current stage: animated clock-like indicator instead of a completed tick */
+.timeline-item.current .timeline-dot{display:grid;place-items:center}
+.current-clock-svg{display:block;width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:600px){.current-clock-svg{width:17px;height:17px}}
+
+</style>
+
+<style id="compact-premium-responsive-tuning">
+/* Compact premium layout: preserve existing form, CAPTCHA and server logic */
+.header-inner{padding:14px 22px;gap:18px}
+.person{width:88px}
+.person img{width:68px;height:78px;border-radius:10px}
+.person p{font-size:11px;margin-top:5px}
+.brand .small{font-size:10px;letter-spacing:.6px}
+.brand h1{font-size:clamp(22px,2.5vw,32px);line-height:1.25;margin:4px 0}
+.brand h2{font-size:14px}
+.brand .subtitle{font-size:11px;margin-top:4px}
+.main{margin:22px auto;padding:0 18px;max-width:900px}
+.intro{margin-bottom:16px}
+.intro .tag{padding:5px 11px;margin-bottom:8px;font-size:11px}
+.intro h2{font-size:clamp(21px,2.4vw,27px)}
+.intro p{font-size:12px;margin-top:5px}
+.card{border-radius:16px;box-shadow:0 12px 32px rgba(26,55,95,.09)}
+.card-head{padding:17px 22px;gap:13px}
+.head-icon{width:44px;height:44px;border-radius:12px}
+.card-head h3{font-size:17px}
+.card-head p{font-size:11px;margin-top:3px}
+.form{padding:22px}
+.field{margin-bottom:17px}
+.label{font-size:12px;margin-bottom:7px}
+.input{height:48px;border-radius:10px;font-size:14px}
+@media(max-width:600px){
+ .topline{height:3px}
+ .header-inner{padding:7px 7px;gap:5px}
+ .person{width:47px}
+ .person img{width:42px;height:51px;border-radius:7px;border-width:1px}
+ .person p{font-size:7px;margin-top:3px;line-height:1.2}
+ .brand .small{font-size:7px;letter-spacing:0;line-height:1.3}
+ .brand h1{font-size:15px;line-height:1.25;margin:2px 0}
+ .brand h2{font-size:10px;line-height:1.3}
+ .brand .subtitle{font-size:7px;line-height:1.3;margin-top:2px}
+ .main{margin:12px auto;padding:0 9px}
+ .intro{margin-bottom:11px}
+ .intro .tag{padding:4px 9px;font-size:9px;margin-bottom:5px}
+ .intro h2{font-size:18px;line-height:1.3}
+ .intro p{font-size:10px;line-height:1.45;margin-top:4px}
+ .card{border-radius:12px}
+ .card-head{padding:12px 13px;gap:10px}
+ .head-icon{width:34px;height:34px;border-radius:9px}
+ .card-head h3{font-size:13px}
+ .card-head p{font-size:9px;line-height:1.4;margin-top:2px}
+ .form{padding:13px}
+ .field{margin-bottom:13px}
+ .label{font-size:11px;margin-bottom:5px}
+ .input{height:42px;padding:0 11px;font-size:12px;border-radius:9px}
+ .captcha{padding:10px;border-radius:11px}
+ .cap-title{font-size:10px}
+ .live{font-size:8px}
+ .cap-display{min-height:55px}
+ .formula{font-size:21px}
+ .cap-bottom{gap:7px}
+ .refresh{min-height:36px;padding:0 8px;font-size:9px}
+ .search-btn{height:44px;font-size:12px;border-radius:9px}
+ .result-section{padding:0 13px 13px}
+ .result-head h3{font-size:13px}
+ .result-label{font-size:8px;padding:4px 7px}
+ .result-box{padding:10px;font-size:10px}
+ .result-box th,.result-box td{padding:7px;font-size:9px}
+ .modal{max-width:min(340px,calc(100vw - 24px));border-radius:15px}
+ .modal-body{padding:19px 15px}
+ .error-icon{width:55px;height:55px;border-radius:16px}
+ .modal h3{font-size:17px}
+ .modal p{font-size:11px}
+ .modal-actions{gap:7px}
+ .modal-btn{font-size:10px}
+}
+@media(max-width:360px){
+ .header-inner{padding:6px 5px}
+ .person{width:40px}
+ .person img{width:36px;height:45px}
+ .brand h1{font-size:13px}
+ .brand h2{font-size:9px}
+ .brand .subtitle{font-size:6.5px}
+ .main{padding:0 7px;margin:10px auto}
+ .form{padding:11px}
+}
+
+
+/* Stepper polish: continuous dot-to-dot rail + compact responsive cards */
+.timeline-list{padding:20px 22px 24px}
+.timeline-item{grid-template-columns:38px minmax(0,1fr);gap:12px;padding-bottom:22px}
+.timeline-rail:after{top:17px;bottom:calc(-22px - 17px);width:3px;background:linear-gradient(180deg,#cbd8e7,#dce5ef);z-index:0}
+.timeline-item.done .timeline-rail:after{background:linear-gradient(180deg,#16a34a,#22c55e)}
+.timeline-item.current .timeline-rail:after{background:linear-gradient(180deg,#dc2626,#dce5ef)}
+.timeline-dot{position:relative;flex:0 0 34px;box-sizing:border-box}
+.timeline-item:last-child .timeline-rail:after{display:none}
+@media(max-width:600px){
+ .timeline-list{padding:14px 12px 18px}
+ .timeline-item{grid-template-columns:30px minmax(0,1fr);gap:9px;padding-bottom:15px}
+ .timeline-rail:after{top:15px;bottom:calc(-15px - 15px);width:2.5px}
+ .timeline-dot{width:30px;height:30px;flex-basis:30px;font-size:12px}
+ .timeline-item.current .timeline-dot{box-shadow:0 0 0 3px #fee2e2,0 4px 10px #dc262625}
+ .timeline-content{padding:10px 11px;border-radius:11px}
+ .timeline-stage{font-size:9px;margin-bottom:4px}
+ .timeline-title{font-size:12.5px;line-height:1.45}
+ .timeline-note{font-size:10.5px;line-height:1.45;margin-top:4px}
+ .timeline-pill{margin-top:6px;padding:3px 7px;font-size:8px}
+}
+
+</style>
+
+<style>
+/* Premium compact form refinements: clearer heading + larger entry fields */
+.card-head{
+  padding:15px 17px!important;
+  gap:12px!important;
+  background:linear-gradient(120deg,#123d70 0%,#2468ad 58%,#347fc0 100%)!important;
+  border-bottom:1px solid #8bb9e3!important;
+}
+.card-head h3{
+  font-size:clamp(16px,2.2vw,19px)!important;
+  line-height:1.35!important;
+  font-weight:900!important;
+  letter-spacing:.1px!important;
+  color:#fff!important;
+  margin:0 0 3px!important;
+  text-shadow:0 1px 2px #082c4c30!important;
+}
+.card-head p{
+  font-size:11px!important;
+  line-height:1.45!important;
+  font-weight:600!important;
+  color:#eaf4ff!important;
+  margin:0!important;
+}
+.card-head .head-icon{
+  width:43px!important;height:43px!important;min-width:43px!important;
+  display:grid!important;place-items:center!important;
+  border-radius:12px!important;
+  background:linear-gradient(145deg,#ffffff30,#ffffff12)!important;
+  border:1px solid #ffffff40!important;
+  box-shadow:inset 0 1px #ffffff25!important;
+}
+.card .form{padding-top:13px!important}
+.card .label{
+  display:block!important;
+  font-size:13px!important;
+  line-height:1.5!important;
+  font-weight:850!important;
+  color:#263e5c!important;
+  margin-bottom:7px!important;
+}
+.card .input{
+  min-height:52px!important;
+  height:52px!important;
+  padding:0 15px!important;
+  border-radius:12px!important;
+  font-size:15px!important;
+  -webkit-text-size-adjust:100%!important;
+  text-size-adjust:100%!important;
+  font-weight:650!important;
+  letter-spacing:.1px!important;
+  border:1px solid #c7d6e7!important;
+  background:linear-gradient(180deg,#fff,#fbfdff)!important;
+  box-shadow:0 2px 5px #173b6310,inset 0 1px 1px #ffffff!important;
+}
+.card .input:focus{
+  border-color:#4388c7!important;
+  box-shadow:0 0 0 3px #4388c71c,0 4px 12px #173b6310!important;
+}
+.card .field{margin-bottom:13px!important}
+.input-choice-divider{margin:0 0 13px!important;gap:12px!important}
+.input-choice-divider .choice-text{font-size:12px!important;font-weight:900!important;min-width:34px!important;height:30px!important;border-radius:18px!important;background:linear-gradient(135deg,#eef5ff,#e2edfa)!important;border:1px solid #d2dfef!important;color:#244f7b!important;box-shadow:0 2px 5px #193f6710!important}
+.intro{margin-top:0!important;margin-bottom:13px!important;padding-top:8px!important;padding-bottom:0!important}
+.intro h2{font-weight:900!important;letter-spacing:.1px!important}
+@media(max-width:600px){
+ .card-head{padding:12px 13px!important;gap:10px!important}
+ .card-head h3{font-size:15px!important}
+ .card-head p{font-size:10px!important}
+ .card-head .head-icon{width:38px!important;height:38px!important;min-width:38px!important;border-radius:10px!important}
+ .card .form{padding:11px 12px 13px!important}
+ .card .label{font-size:12px!important;margin-bottom:6px!important}
+ .card .input{height:49px!important;min-height:49px!important;font-size:15px!important;padding:0 12px!important;border-radius:11px!important;transition:border-color .2s,box-shadow .2s,background-color .2s!important}
+ .card .field{margin-bottom:11px!important}
+ .input-choice-divider{margin:0 0 11px!important}
+ .intro{margin-bottom:10px!important;padding-top:5px!important}
+}
+
+
+/* Stepper polish: continuous dot-to-dot rail + compact responsive cards */
+.timeline-list{padding:20px 22px 24px}
+.timeline-item{grid-template-columns:38px minmax(0,1fr);gap:12px;padding-bottom:22px}
+.timeline-rail:after{top:17px;bottom:calc(-22px - 17px);width:3px;background:linear-gradient(180deg,#cbd8e7,#dce5ef);z-index:0}
+.timeline-item.done .timeline-rail:after{background:linear-gradient(180deg,#16a34a,#22c55e)}
+.timeline-item.current .timeline-rail:after{background:linear-gradient(180deg,#dc2626,#dce5ef)}
+.timeline-dot{position:relative;flex:0 0 34px;box-sizing:border-box}
+.timeline-item:last-child .timeline-rail:after{display:none}
+@media(max-width:600px){
+ .timeline-list{padding:14px 12px 18px}
+ .timeline-item{grid-template-columns:30px minmax(0,1fr);gap:9px;padding-bottom:15px}
+ .timeline-rail:after{top:15px;bottom:calc(-15px - 15px);width:2.5px}
+ .timeline-dot{width:30px;height:30px;flex-basis:30px;font-size:12px}
+ .timeline-item.current .timeline-dot{box-shadow:0 0 0 3px #fee2e2,0 4px 10px #dc262625}
+ .timeline-content{padding:10px 11px;border-radius:11px}
+ .timeline-stage{font-size:9px;margin-bottom:4px}
+ .timeline-title{font-size:12.5px;line-height:1.45}
+ .timeline-note{font-size:10.5px;line-height:1.45;margin-top:4px}
+ .timeline-pill{margin-top:6px;padding:3px 7px;font-size:8px}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<header class="header">
+ <div class="header-inner">
+  <div class="person">
+   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png" alt="प्रधानमंत्री नरेंद्र मोदी">
+   <p>नरेंद्र मोदी</p>
+  </div>
+  <div class="brand">
+   <div class="small">जनकल्याण एवं सेवा पोर्टल</div>
+   <h1>मुख्यमंत्री कमल योजना</h1>
+   <h2>आवेदन की स्थिति (STATUS)</h2>
+   <div class="subtitle">ऑनलाइन आवेदन स्थिति जाँच</div>
+  </div>
+  <div class="person">
+   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yogi_Adityanath.jpg" alt="मुख्यमंत्री योगी आदित्यनाथ">
+   <p>योगी आदित्यनाथ</p>
+  </div>
+ </div>
+</header>
+
+<main class="main">
+ <div class="intro">
+  <div class="tag">आवेदन जानकारी</div>
+  <h2>आवेदन स्थिति जाँचें</h2>
+  <p>अपना विवरण भरें और आवेदन की वर्तमान स्थिति प्राप्त करें।</p>
+ </div>
+
+ <section class="card">
+  <div class="card-head">
+   <div class="head-icon">
+    <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+     <rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9h8M8 13h5M8 16h3"/>
+    </svg>
+   </div>
+   <div>
+    <h3>आवेदन की जानकारी</h3>
+    <p>आवेदन संख्या या पंजीकृत मोबाइल नंबर दर्ज करें।</p>
+   </div>
+  </div>
+
+  <div class="form">
+   <form id="statusForm">
+    <div class="field">
+     <label class="label" for="appNo">आवेदन संख्या (Application No.)</label>
+     <input class="input" type="text" id="appNo" placeholder="आवेदन संख्या दर्ज करें" autocomplete="off">
+    </div>
+
+    <div class="input-choice-divider" aria-label="आवेदन संख्या या पंजीकृत मोबाइल नंबर">
+     <span class="choice-line"></span>
+     <span class="choice-text">या</span>
+     <span class="choice-line"></span>
+    </div>
+
+    <div class="field">
+     <label class="label" for="mobileNo">पंजीकृत मोबाइल नंबर (Mobile No.)</label>
+     <input class="input" type="tel" id="mobileNo" placeholder="10 अंकों का मोबाइल नंबर" maxlength="10" inputmode="numeric" autocomplete="tel">
+    </div>
+
+    <div class="security-row">
+     <div class="field">
+      <div class="captcha">
+       <div class="cap-head">
+        <div class="cap-title">CAPTCHA सत्यापन</div>
+        <div class="live"><span class="live-dot"></span> LIVE SESSION</div>
+       </div>
+       <div class="cap-display" id="capBox"><div class="formula">लोड हो रहा है...</div></div>
+       <div class="cap-bottom">
+        <small>सुरक्षा प्रश्न का सही उत्तर दर्ज करें।</small>
+        <button type="button" class="refresh" id="refreshBtn" onclick="loadCaptcha(true)">नया CAPTCHA</button>
+       </div>
+      </div>
+     </div>
+
+     <div class="field answer-field">
+      <div class="field">
+       <label class="label" for="captcha">CAPTCHA का उत्तर *</label>
+       <input class="input" type="text" id="captcha" placeholder="उत्तर दर्ज करें" required autocomplete="off" aria-describedby="captchaError">
+       <div class="captcha-inline-error" id="captchaError" role="alert" aria-live="polite"></div>
+      </div>
+     </div>
+    </div>
+
+    <button class="search-btn" id="subBtn" type="submit">
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
+     </svg>
+     आवेदन की स्थिति खोजें
+    </button>
+   </form>
+  </div>
+
+  <!-- Result is kept hidden for existing script compatibility; actual status opens in the result popup. -->
+  <div id="result" hidden></div>
+ </section>
+</main>
+
+<!-- Application result popup -->
+<div class="modal-overlay" id="statusModal" role="dialog" aria-modal="true" aria-labelledby="statusModalTitle">
+ <div class="modal">
+  <div class="modal-top" style="background:linear-gradient(90deg,#16a34a,#34d399)"></div>
+  <div class="modal-body">
+   <h3 id="statusModalTitle">आवेदन का परिणाम</h3>
+   <p>आपके आवेदन से प्राप्त जानकारी नीचे दी गई है।</p>
+   <div id="statusModalResult" class="result-box" style="text-align:left;max-height:45vh;overflow:auto;margin-top:18px"></div>
+   <div class="modal-actions"><button class="modal-btn close-btn" onclick="closeStatusModal()">बंद करें</button></div>
+  </div>
+ </div>
+</div>
+
+<!-- Server Error Modal -->
+<div class="modal-overlay" id="errorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal">
+  <div class="modal-top"></div>
+  <div class="modal-body">
+   <h3 id="modalTitle">सर्वर में त्रुटि है</h3>
+   <p id="modalMessage">सर्वर से संपर्क नहीं हो पा रहा है। कृपया कुछ देर बाद पुनः प्रयास करें।</p>
+   <div class="error-detail" id="errorDetail">आपका आवेदन विवरण सुरक्षित रखा गया है।</div>
+   <div class="modal-actions">
+    <button class="modal-btn close-btn" onclick="closeModal()">बंद करें</button>
+    <button class="modal-btn retry-btn" onclick="retryAction()">पुनः प्रयास करें</button>
+   </div>
+  </div>
+ </div>
+</div>
+
+<!-- Timeline Modal -->
+<div class="timeline-overlay" id="timelineModal" role="dialog" aria-modal="true" aria-labelledby="timelineTitle">
+ <div class="timeline-panel">
+  <div class="timeline-head">
+   <div><h3 id="timelineTitle">आवेदन की प्रगति — सभी अपडेट</h3><p>आवेदन प्रक्रिया के छह चरण</p></div>
+   <button class="timeline-close" type="button" onclick="closeTimeline()" aria-label="बंद करें">×</button>
+  </div>
+  <div class="timeline-list" id="timelineList"></div>
+ </div>
+</div>
+
+<script>
+let currentSessionId = null;
+let sessionExpiresAt = 0;
+let expectedCaptchaAnswer = null;
+let preloadedCaptcha = null;
+let isLoadingCaptcha = false;
+let isPrefetching = false;
+let isChecking = false;
+let lastAction = "captcha";
+let lastApplicationState = "";
+
+function esc(s){
+ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+
+function showCaptchaInlineError(message="CAPTCHA का उत्तर गलत है। सही उत्तर दर्ज करें।"){
+ const input=document.getElementById("captcha");
+ const error=document.getElementById("captchaError");
+ error.textContent=message; error.classList.add("show");
+ input.classList.add("captcha-invalid"); input.setAttribute("aria-invalid","true");
+ input.focus({preventScroll:true});
+}
+function clearCaptchaInlineError(){
+ const input=document.getElementById("captcha");
+ const error=document.getElementById("captchaError");
+ error.textContent=""; error.classList.remove("show");
+ input.classList.remove("captcha-invalid"); input.removeAttribute("aria-invalid");
+}
+function calculateCaptchaAnswer(formula){
+ const normalized=String(formula||"").replace(/×/g,"*").replace(/÷/g,"/").replace(/−/g,"-").replace(/,/g,"").trim();
+ const match=normalized.match(/(-?\d+(?:\.\d+)?)\s*([+\-*\/])\s*(-?\d+(?:\.\d+)?)/);
+ if(!match) return null;
+ const a=Number(match[1]), b=Number(match[3]);
+ switch(match[2]){case "+":return a+b;case "-":return a-b;case "*":return a*b;case "/":return b!==0?a/b:null;default:return null;}
+}
+
+let dialogScrollY = 0;
+function syncDialogScrollLock(){
+ const anyOpen = !!document.querySelector(".modal-overlay.show,.timeline-overlay.show");
+ if(anyOpen && !document.body.classList.contains("dialog-open")){
+  dialogScrollY = window.scrollY || window.pageYOffset || 0;
+  document.documentElement.classList.add("dialog-open");
+  document.body.classList.add("dialog-open");
+  document.body.style.top = `-${dialogScrollY}px`;
+ }else if(!anyOpen && document.body.classList.contains("dialog-open")){
+  document.documentElement.classList.remove("dialog-open");
+  document.body.classList.remove("dialog-open");
+  document.body.style.top = "";
+  window.scrollTo(0,dialogScrollY);
+ }
+}
+const dialogObserver = new MutationObserver(syncDialogScrollLock);
+document.querySelectorAll(".modal-overlay,.timeline-overlay").forEach(el=>dialogObserver.observe(el,{attributes:true,attributeFilter:["class"]}));
+
+function showStatusModal(html){
+ const box = document.getElementById("statusModalResult");
+ const source = document.createElement("div");
+ source.innerHTML = String(html ?? "");
+ const raw = (source.innerText || source.textContent || "").replace(/\s+/g," ").trim();
+ const marker = raw.search(/CMKAMAL/i);
+ const cleaned = marker >= 0 ? raw.slice(marker) : raw;
+ const numberMatch = cleaned.match(/CMKAMAL[\w\/-]*/i);
+ const applicantMatch = cleaned.match(/(?:आवेदिका|आवेदक|आवेदनकर्ता)\s*(?:का|की)?\s*नाम\s*[-:：]?\s*([^|,;]+?)(?=\s*(?:आवेदन की स्थिति|स्थिति|जिला|$))/i);
+ let stateMatch = cleaned.match(/(?:आवेदन की स्थिति|स्थिति)\s*[-:：]?\s*(.+)$/i);
+ if(!stateMatch) stateMatch = cleaned.match(/(जिला स्तरीय समिति[^।]*?(?:अग्रसारित|प्रेषित|स्वीकृत|निरस्त)[^।]*)/i);
+ const applicationNo = numberMatch ? numberMatch[0].trim() : "आवेदन संख्या उपलब्ध नहीं";
+ const applicant = applicantMatch ? applicantMatch[1].trim().replace(/[|,;]+$/g,"") : "नाम उपलब्ध नहीं";
+ let state = stateMatch ? stateMatch[1].trim().replace(/^[-:：\s]+/,"").replace(/[|]+/g," ") : "स्थिति का विवरण प्राप्त हुआ है।";
+ state = state.replace(/\s*(?:©|\bCM[- ]?KAMAL\s+Yojana\s+Portal|उत्तर प्रदेश सरकार|गोपनीयता नीति|नियम एवं शर्तें|सुगम्यता|सहायता\s*:|हेल्पलाइन).*$/i," ").replace(/\s{2,}/g," ").trim();
+ // Keep the payment-processing status concise; strip trailing page/button text accidentally included in the source response.
+ if (/भुगतान\s*हेतु\s*प्रक्रियाधीन/i.test(state)) { state = "भुगतान हेतु प्रक्रियाधीन"; } else { state = state.replace(/\s*(?:आवेदन की स्थिति|बंद करें|सभी अपडेट देखें).*$/i,"").trim(); }
+ lastApplicationState = state;
+ const cardHtml = `<div class="status-result-card">
+  <div class="status-number"><span class="status-caption">आवेदन संख्या</span><span class="status-value">${esc(applicationNo)}</span></div>
+  <div class="status-applicant"><span class="status-caption">आवेदिका का नाम</span><span class="status-value">${esc(applicant)}</span></div>
+  <div class="status-state"><span class="status-caption">आवेदन की स्थिति</span><div class="status-value">${esc(state)}</div><button type="button" class="all-updates-btn" onclick="openTimelineFromCurrent()">सभी अपडेट देखें</button></div>
+ </div>`;
+ requestAnimationFrame(()=>{
+  box.innerHTML = cardHtml;
+  document.getElementById("statusModal").classList.add("show");
+ });
+}
+
+const applicationStages = [
+ {title:"बीडीओ/एसडीएम स्तर पर लंबित है",note:"ब्लॉक/निकाय स्तर पर जांच हो रही है"},
+ {title:"बीडीओ/एसडीएम स्तर पर प्रक्रियाधीन",note:"जांच प्रक्रिया नोडल अधिकारी/एसडीएम के पास"},
+ {title:"बीडीओ/एसडीएम के सत्यापन के उपरांत ज़िला स्तरीय समिति के अनुमोदन हेतु प्रक्रियाधीन",note:"नोडल अधिकारी/एसडीएम द्वारा ज़िला स्तर पर प्रेषित"},
+ {title:"ज़िला स्तरीय समिति द्वारा मुख्यालय को अग्रसारित",note:"जिले द्वारा प्रदेश स्तर पर 24 घंटों में पैसा ट्रांसफर"},
+ {title:"भुगतान हेतु प्रक्रियाधीन",note:"भुगतान की प्रक्रिया जारी है"},
+ {title:"कमल योजना की ₹10,000 की प्रथम किस्त की धनराशि आपके बैंक खाते में अंतरित कर दी गई है",note:"आपके खाते में पैसा भेज दिया गया है"}
+];
+
+function detectApplicationStage(state){
+ const t = String(state||"").toLowerCase().replace(/[ज़ज़]/g,"ज").replace(/\s+/g," ").trim();
+ if(/बैंक खाते में अंतरित|धनराशि.*अंतरित|प्रथम किस्त|पैसा.*भेज/.test(t)) return 6;
+ if(/भुगतान हेतु प्रक्रियाधीन|भुगतान.*प्रक्रियाधीन|पेमेंट.*प्रोसेस/.test(t)) return 5;
+ if(/जिला स्तरीय समिति द्वारा मुख्यालय को अग्रसारित|मुख्यालय.*अग्रसारित|प्रदेश स्तर/.test(t)) return 4;
+ if(/अनुमोदन हेतु प्रक्रियाधीन|जिला स्तरीय समिति.*प्रक्रियाधीन/.test(t)) return 3;
+ if(/नोडल अधिकारी|एसडीएम स्तर पर प्रक्रियाधीन|बीडीओ.*प्रक्रियाधीन|प्रक्रियाधीन/.test(t)) return 2;
+ return 1;
+}
+
+function openTimelineFromCurrent(){ openTimeline(lastApplicationState); }
+function openTimeline(state){
+ const current = detectApplicationStage(state);
+ document.getElementById("timelineList").innerHTML = applicationStages.map((stage,i)=>{
+  const n = i+1, done = n < current, isCurrent = n === current, final = n === 6;
+  const cls = (done ? "done " : isCurrent ? "current " : "future ") + (final ? "final" : "");
+  const dot = done ? "✓" : isCurrent ? '<svg class="current-clock-svg" viewBox="0 0 24 24" aria-label="वर्तमान चरण जारी है" role="img"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>' : n;
+  const pill = n === 5 ? "धनराशि लंबित" : done ? "पूरा हो चुका" : isCurrent ? (final ? "धनराशि अंतरित" : "वर्तमान चरण") : "आगे का चरण";
+  return `<div class="timeline-item ${cls}"><div class="timeline-rail"><div class="timeline-dot">${dot}</div></div><div class="timeline-content"><div class="timeline-stage">STAGE ${n}</div><div class="timeline-title">${esc(stage.title)}</div><div class="timeline-note">${esc(stage.note)}</div><span class="timeline-pill">${pill}</span></div></div>`;
+ }).join("");
+ document.getElementById("timelineModal").classList.add("show");
+}
+function closeTimeline(){ document.getElementById("timelineModal").classList.remove("show"); }
+document.getElementById("timelineModal").addEventListener("click",function(e){ if(e.target === this) closeTimeline(); });
+
+function closeStatusModal(){ document.getElementById("statusModal").classList.remove("show"); }
+document.getElementById("statusModal").addEventListener("click",function(e){ if(e.target === this) closeStatusModal(); });
+
+function showServerError(message, detail){
+ document.getElementById("modalMessage").textContent = message || "सर्वर से संपर्क नहीं हो पा रहा है।";
+ document.getElementById("errorDetail").textContent = detail || "कृपया कुछ देर बाद पुनः प्रयास करें।";
+ document.getElementById("errorModal").classList.add("show");
+}
+function closeModal(){ document.getElementById("errorModal").classList.remove("show"); }
+async function retryAction(){
+ closeModal();
+ if(lastAction === "check" && currentSessionId && Date.now() <= sessionExpiresAt) await checkStatus();
+ else await loadCaptcha(true);
+}
+document.getElementById("errorModal").addEventListener("click",function(e){ if(e.target === this) closeModal(); });
+document.addEventListener("keydown",function(e){ if(e.key === "Escape") closeModal(); });
+
+function applyCaptchaSession(data){
+ currentSessionId = data.sessionId;
+ sessionExpiresAt = Number(data.expiresAt || (Date.now() + 10 * 60 * 1000));
+ const formulaText = data.captchaFormula || data.captchaQuestion || "";
+ expectedCaptchaAnswer = calculateCaptchaAnswer(formulaText);
+ clearCaptchaInlineError();
+ document.getElementById("capBox").innerHTML = formulaText
+  ? `<div class="formula">${esc(formulaText)}</div>`
+  : '<div class="formula">CAPTCHA उपलब्ध नहीं</div>';
+}
+
+async function prefetchCaptcha(){
+ if(isPrefetching || preloadedCaptcha) return;
+ isPrefetching = true;
+ try{
+  const res = await fetch("/api/start",{ cache:"no-store" });
+  const data = await res.json();
+  if(res.ok && data.sessionId){
+   preloadedCaptcha = {
+    sessionId: data.sessionId,
+    expiresAt: Number(data.expiresAt || (Date.now() + 10 * 60 * 1000)),
+    captchaFormula: data.captchaFormula || data.captchaQuestion || ""
+   };
+  }
+ }catch(e){}
+ finally{ isPrefetching = false; }
+}
+
+async function loadCaptcha(forceRefresh = false){
+ if(isLoadingCaptcha || isChecking) return;
+ lastAction = "captcha";
+ const capBox = document.getElementById("capBox");
+ const refreshBtn = document.getElementById("refreshBtn");
+
+ if(!forceRefresh && preloadedCaptcha && Date.now() < preloadedCaptcha.expiresAt - 15000){
+  const next = preloadedCaptcha;
+  preloadedCaptcha = null;
+  applyCaptchaSession(next);
+  prefetchCaptcha();
+  return;
+ }
+
+ isLoadingCaptcha = true;
+ refreshBtn.disabled = true;
+ capBox.innerHTML = '<div class="formula">लोड हो रहा है...</div>';
+ try{
+  const res = await fetch("/api/start",{ cache:"no-store" });
+  const data = await res.json();
+  if(!res.ok || !data.sessionId){
+   currentSessionId = null; expectedCaptchaAnswer = null;
+   capBox.innerHTML = '<div class="formula">CAPTCHA उपलब्ध नहीं</div>';
+   showServerError(res.status >= 500 ? "सर्वर में त्रुटि है" : "CAPTCHA शुरू नहीं हुआ", data.error || "कृपया पुनः प्रयास करें।");
+   return;
+  }
+  applyCaptchaSession(data);
+  prefetchCaptcha();
+ }catch(err){
+  currentSessionId = null; expectedCaptchaAnswer = null;
+  capBox.innerHTML = '<div class="formula">कनेक्शन नहीं हुआ</div>';
+  showServerError("सर्वर में त्रुटि है", "सर्वर से संपर्क नहीं हो पा रहा है।");
+ }finally{
+  isLoadingCaptcha = false;
+  refreshBtn.disabled = false;
+ }
+}
+
+async function checkStatus(){
+ if(isChecking) return;
+ lastAction = "check";
+ const appNo = document.getElementById("appNo").value.trim();
+ const mobileNo = document.getElementById("mobileNo").value.trim();
+ const captcha = document.getElementById("captcha").value.trim();
+ const btn = document.getElementById("subBtn");
+ const resEl = document.getElementById("result");
+
+ if(!currentSessionId || Date.now() > sessionExpiresAt){
+  currentSessionId = null; expectedCaptchaAnswer = null;
+  await loadCaptcha(false);
+  showServerError("Session expire हो गया", "नया CAPTCHA लोड कर दिया गया है।");
+  return;
+ }
+ if(!appNo && !mobileNo){
+  showServerError("जानकारी अधूरी है", "कृपया आवेदन संख्या या मोबाइल नंबर दर्ज करें।");
+  return;
+ }
+ if(!captcha){
+  showCaptchaInlineError("CAPTCHA का उत्तर दर्ज करें।");
+  return;
+ }
+ if(expectedCaptchaAnswer !== null && Number(captcha) !== expectedCaptchaAnswer){
+  showCaptchaInlineError("CAPTCHA का उत्तर गलत है। कृपया सही उत्तर दर्ज करें।");
+  return;
+ }
+ clearCaptchaInlineError();
+
+ isChecking = true;
+ document.getElementById("searchLoader").classList.add("show");
+ btn.disabled = true;
+ btn.innerHTML = '<span class="spinner"></span> स्थिति खोजी जा रही है...';
+ resEl.textContent = "आपके आवेदन की जानकारी प्राप्त की जा रही है...";
+
+ const controller = new AbortController();
+ const timer = setTimeout(()=>controller.abort(), 16000);
+
+ try{
+  const res = await fetch("/api/check",{
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   signal:controller.signal,
+   body:JSON.stringify({ sessionId:currentSessionId, appNo, mobileNo, captcha })
+  });
+  const data = await res.json();
+
+  if(res.status === 400 && (data.code === "SESSION_EXPIRED" || /expire/i.test(String(data.error || "")))){
+   closeStatusModal();
+   currentSessionId = null; expectedCaptchaAnswer = null;
+   showServerError("Session expire हो गया", "नया CAPTCHA लोड कर दिया गया है।");
+   return;
+  }
+
+  if(!res.ok || !data.ok){
+   closeStatusModal();
+   const errTxt = String(data.error || data.resultText || "");
+   if(/captcha|कैप्चा|सत्यापन/i.test(errTxt) && /गलत|wrong|invalid|incorrect|failed|विफल/i.test(errTxt)){
+    showCaptchaInlineError("CAPTCHA का उत्तर गलत है। कृपया सही उत्तर दर्ज करें।");
+   }else{
+    showServerError(res.status >= 500 ? "सर्वर में त्रुटि है" : "गलत आवेदन संख्या", data.error || "गलत आवेदन संख्या");
+   }
+   resEl.textContent = "आवेदन नहीं मिला।";
+  }else{
+   const resultPayload = String(data.resultHtml || data.resultText || "");
+   const plain = resultPayload.replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
+   if(/कैप्चा.{0,35}(?:गलत|अमान्य)|captcha.{0,35}(?:wrong|invalid|failed)/i.test(plain)){
+    closeStatusModal();
+    showCaptchaInlineError("CAPTCHA का उत्तर गलत है। कृपया सही उत्तर दर्ज करें।");
+   }else if(/कोई\s*(?:आवेदन|रिकॉर्ड).*नहीं\s*मिला|record\s*not\s*found/i.test(plain)){
+    closeStatusModal();
+    resEl.textContent = "आवेदन नहीं मिला।";
+    showServerError("गलत आवेदन संख्या / मोबाइल नंबर","दर्ज किए गए विवरण से कोई आवेदन नहीं मिला।");
+   }else{
+    resEl.innerHTML = data.resultHtml || esc(data.resultText || "");
+    showStatusModal(resultPayload);
+   }
+  }
+ }catch(err){
+  showServerError(err && err.name === "AbortError" ? "सर्वर धीमा है" : "सर्वर में त्रुटि है", "कृपया पुनः प्रयास करें।");
+  resEl.textContent = "अनुरोध पूरा नहीं हो सका।";
+ }finally{
+  clearTimeout(timer);
+  isChecking = false;
+  document.getElementById("searchLoader").classList.remove("show");
+  btn.disabled = false;
+  btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg> आवेदन की स्थिति खोजें`;
+  document.getElementById("captcha").value = "";
+  clearCaptchaInlineError();
+  currentSessionId = null; expectedCaptchaAnswer = null;
+  await loadCaptcha(false);
+ }
+}
+
+document.getElementById("captcha").addEventListener("input",clearCaptchaInlineError);
+document.getElementById("statusForm").addEventListener("submit",function(e){ e.preventDefault(); checkStatus(); });
+loadCaptcha(false);
+</script>
+
+<div class="search-loader-overlay" id="searchLoader" aria-live="polite" aria-busy="true">
+ <div class="search-loader-card">
+  <div class="dotted-loader" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <h3>आवेदन की स्थिति खोजी जा रही है</h3>
+  <p>कृपया प्रतीक्षा करें…<br>आपकी जानकारी सर्वर से प्राप्त की जा रही है।</p>
+  <div class="search-loader-track" aria-hidden="true"></div>
+ </div>
+</div>
+
+<style>
+/* Premium compact footer */
+.cm-premium-footer{
+  margin:18px 14px 12px;
+  padding:14px 16px 12px;
+  border:1px solid rgba(35,91,151,.13);
+  border-radius:16px;
+  background:linear-gradient(135deg,#ffffff 0%,#f3f7fc 100%);
+  box-shadow:0 6px 20px rgba(24,67,116,.07);
+  color:#52657b;
+  text-align:center;
+  font-family:inherit;
+}
+.cm-premium-footer .footer-brand{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  color:#173f70;font-weight:800;font-size:13px;margin-bottom:5px;
+}
+.cm-premium-footer .footer-brand-icon{
+  width:25px;height:25px;border-radius:8px;display:grid;place-items:center;
+  color:#fff;background:linear-gradient(135deg,#174a83,#347cc0);
+  box-shadow:0 3px 8px rgba(26,78,132,.2);font-size:13px;
+}
+.cm-premium-footer p{font-size:10.5px;line-height:1.65;margin:3px 0;color:#66788d}
+.cm-premium-footer .footer-rule{height:1px;background:linear-gradient(90deg,transparent,#d6e1ee,transparent);margin:9px 0 7px}
+.cm-premium-footer .footer-meta{font-size:9.5px;color:#7c8da0;display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap}
+.cm-premium-footer .footer-dot{width:3px;height:3px;background:#8ba0b7;border-radius:50%;display:inline-block}
+@media(max-width:600px){.cm-premium-footer{margin:14px 10px 10px;padding:12px 12px 10px;border-radius:13px}.cm-premium-footer .footer-brand{font-size:12px}.cm-premium-footer p{font-size:10px}}
+
+
+/* Stepper polish: continuous dot-to-dot rail + compact responsive cards */
+.timeline-list{padding:20px 22px 24px}
+.timeline-item{grid-template-columns:38px minmax(0,1fr);gap:12px;padding-bottom:22px}
+.timeline-rail:after{top:17px;bottom:calc(-22px - 17px);width:3px;background:linear-gradient(180deg,#cbd8e7,#dce5ef);z-index:0}
+.timeline-item.done .timeline-rail:after{background:linear-gradient(180deg,#16a34a,#22c55e)}
+.timeline-item.current .timeline-rail:after{background:linear-gradient(180deg,#dc2626,#dce5ef)}
+.timeline-dot{position:relative;flex:0 0 34px;box-sizing:border-box}
+.timeline-item:last-child .timeline-rail:after{display:none}
+@media(max-width:600px){
+ .timeline-list{padding:14px 12px 18px}
+ .timeline-item{grid-template-columns:30px minmax(0,1fr);gap:9px;padding-bottom:15px}
+ .timeline-rail:after{top:15px;bottom:calc(-15px - 15px);width:2.5px}
+ .timeline-dot{width:30px;height:30px;flex-basis:30px;font-size:12px}
+ .timeline-item.current .timeline-dot{box-shadow:0 0 0 3px #fee2e2,0 4px 10px #dc262625}
+ .timeline-content{padding:10px 11px;border-radius:11px}
+ .timeline-stage{font-size:9px;margin-bottom:4px}
+ .timeline-title{font-size:12.5px;line-height:1.45}
+ .timeline-note{font-size:10.5px;line-height:1.45;margin-top:4px}
+ .timeline-pill{margin-top:6px;padding:3px 7px;font-size:8px}
+}
+
+</style>
+<footer class="cm-premium-footer" aria-label="वेबसाइट फुटर">
+  <div class="footer-brand"><span class="footer-brand-icon" aria-hidden="true">✓</span> मुख्यमंत्री कमल योजना — आवेदन स्थिति</div>
+  <p>आवेदन की स्थिति जानने हेतु अपना विवरण सावधानीपूर्वक दर्ज करें।</p>
+  <p>यह पोर्टल आवेदन स्थिति देखने में सहायता के लिए है। आधिकारिक जानकारी एवं दिशा-निर्देश संबंधित विभाग से सत्यापित करें।</p>
+  <div class="footer-rule"></div>
+  <div class="footer-meta"><span>सुरक्षित आवेदन जाँच</span><span class="footer-dot"></span><span>सरल एवं सुविधाजनक सेवा</span></div>
+</footer>
+
+</body>
+</html>
